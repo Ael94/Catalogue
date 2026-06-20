@@ -1,0 +1,9 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F5E7CC"/>
+  <rect x="110" y="140" width="980" height="620" rx="48" fill="#FFF8EB"/>
+  <rect x="300" y="290" width="600" height="90" rx="45" transform="rotate(18 300 290)" fill="#9AA4B2"/>
+  <rect x="260" y="255" width="120" height="160" rx="24" transform="rotate(18 260 255)" fill="#6B7280"/>
+  <path d="M787 430L865 456" stroke="#CBD5E1" stroke-width="18" stroke-linecap="round"/>
+  <path d="M760 395L910 444" stroke="#CBD5E1" stroke-width="18" stroke-linecap="round"/>
+  <text x="140" y="210" fill="#7C4B17" font-size="46" font-family="Arial" font-weight="700">Vis à bois</text>
+</svg>

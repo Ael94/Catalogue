@@ -1,0 +1,9 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F4E6CB"/>
+  <rect x="110" y="140" width="980" height="620" rx="48" fill="#FFF9F0"/>
+  <rect x="270" y="380" width="640" height="90" rx="45" fill="#2563EB"/>
+  <path d="M375 380V470" stroke="#93C5FD" stroke-width="14"/>
+  <path d="M505 380V470" stroke="#93C5FD" stroke-width="14"/>
+  <path d="M635 380V470" stroke="#93C5FD" stroke-width="14"/>
+  <text x="140" y="210" fill="#7C4B17" font-size="46" font-family="Arial" font-weight="700">Cheville à frapper</text>
+</svg>

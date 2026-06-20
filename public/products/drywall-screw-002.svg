@@ -1,0 +1,9 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#EDE2CC"/>
+  <rect x="110" y="140" width="980" height="620" rx="48" fill="#FFF9EE"/>
+  <rect x="310" y="340" width="550" height="70" rx="35" transform="rotate(-16 310 340)" fill="#4B5563"/>
+  <circle cx="350" cy="365" r="62" fill="#111827"/>
+  <path d="M330 348H370" stroke="#F9FAFB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M350 328V368" stroke="#F9FAFB" stroke-width="10" stroke-linecap="round"/>
+  <text x="140" y="210" fill="#7C4B17" font-size="46" font-family="Arial" font-weight="700">Vis placo</text>
+</svg>

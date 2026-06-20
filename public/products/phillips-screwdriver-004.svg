@@ -1,0 +1,9 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F3E4C5"/>
+  <rect x="110" y="140" width="980" height="620" rx="48" fill="#FFF8EC"/>
+  <rect x="250" y="405" width="360" height="120" rx="60" fill="#A16207"/>
+  <rect x="600" y="445" width="250" height="40" rx="20" fill="#94A3B8"/>
+  <path d="M860 465H950" stroke="#475569" stroke-width="18" stroke-linecap="round"/>
+  <path d="M905 420V510" stroke="#475569" stroke-width="18" stroke-linecap="round"/>
+  <text x="140" y="210" fill="#7C4B17" font-size="46" font-family="Arial" font-weight="700">Tournevis PH2</text>
+</svg>

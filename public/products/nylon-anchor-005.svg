@@ -1,0 +1,9 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F6E8D2"/>
+  <rect x="110" y="140" width="980" height="620" rx="48" fill="#FFFAF2"/>
+  <rect x="300" y="360" width="600" height="120" rx="60" fill="#DC2626"/>
+  <path d="M345 395H855" stroke="#FCA5A5" stroke-width="12" stroke-dasharray="16 18"/>
+  <path d="M405 345V495" stroke="#FCA5A5" stroke-width="10"/>
+  <path d="M790 345V495" stroke="#FCA5A5" stroke-width="10"/>
+  <text x="140" y="210" fill="#7C4B17" font-size="46" font-family="Arial" font-weight="700">Cheville nylon</text>
+</svg>

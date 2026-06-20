@@ -1,0 +1,8 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F0E3CB"/>
+  <rect x="110" y="140" width="980" height="620" rx="48" fill="#FFF8ED"/>
+  <rect x="230" y="425" width="350" height="90" rx="45" fill="#C2410C"/>
+  <rect x="560" y="448" width="300" height="44" rx="22" fill="#94A3B8"/>
+  <path d="M860 463H955" stroke="#475569" stroke-width="24" stroke-linecap="round"/>
+  <text x="140" y="210" fill="#7C4B17" font-size="46" font-family="Arial" font-weight="700">Tournevis plat</text>
+</svg>
